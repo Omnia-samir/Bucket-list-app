@@ -6,7 +6,7 @@ from theme import BG, ACCENT, FONT_HEADING
 from data import DEFAULT_GOALS, DEFAULT_PROFILE
 
 from screens.welcome_screen   import WelcomeScreen
-# from screens.home_screen      import HomeScreen
+from screens.home_screen      import HomeScreen
 # from screens.add_goal_screen  import AddGoalScreen
 # from screens.view_goals_screen import ViewGoalsScreen
 # from screens.details_screen   import DetailsScreen
@@ -37,7 +37,7 @@ class BucketListApp(tk.Tk):
         self._screens = {}
         for name, cls in [
             ("welcome",    WelcomeScreen),
-            # ("home",       HomeScreen),
+            ("home",       HomeScreen),
             # ("add_goal",   AddGoalScreen),
             # ("view_goals", ViewGoalsScreen),
             # ("details",    DetailsScreen),
