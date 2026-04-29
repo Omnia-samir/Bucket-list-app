@@ -10,8 +10,8 @@ from screens.home_screen      import HomeScreen
 from screens.add_goal_screen  import AddGoalScreen
 from screens.view_goals_screen import ViewGoalsScreen
 from screens.details_screen   import DetailsScreen
-# from screens.completed_screen import CompletedScreen
-# from screens.profile_screen   import ProfileScreen
+from screens.completed_screen import CompletedScreen
+from screens.profile_screen   import ProfileScreen
 
 
 class BucketListApp(tk.Tk):
@@ -41,8 +41,8 @@ class BucketListApp(tk.Tk):
             ("add_goal",   AddGoalScreen),
             ("view_goals", ViewGoalsScreen),
             ("details",    DetailsScreen),
-            # ("completed",  CompletedScreen),
-            # ("profile",    ProfileScreen),
+            ("completed",  CompletedScreen),
+            ("profile",    ProfileScreen),
         ]:
             frame = cls(self._container, self)
             frame.grid(row=0, column=0, sticky="nsew")
