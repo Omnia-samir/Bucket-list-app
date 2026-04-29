@@ -7,7 +7,7 @@ from data import DEFAULT_GOALS, DEFAULT_PROFILE
 
 from screens.welcome_screen   import WelcomeScreen
 from screens.home_screen      import HomeScreen
-# from screens.add_goal_screen  import AddGoalScreen
+from screens.add_goal_screen  import AddGoalScreen
 # from screens.view_goals_screen import ViewGoalsScreen
 # from screens.details_screen   import DetailsScreen
 # from screens.completed_screen import CompletedScreen
@@ -38,7 +38,7 @@ class BucketListApp(tk.Tk):
         for name, cls in [
             ("welcome",    WelcomeScreen),
             ("home",       HomeScreen),
-            # ("add_goal",   AddGoalScreen),
+            ("add_goal",   AddGoalScreen),
             # ("view_goals", ViewGoalsScreen),
             # ("details",    DetailsScreen),
             # ("completed",  CompletedScreen),
